@@ -1,0 +1,35 @@
+[package]
+name = "khepri-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "khepri-cli"
+path = "src/main.rs"
+
+[lib]
+name = "khepri_cli"
+path = "src/lib.rs"
+
+[dependencies]
+khepri-lib.workspace = true
+erltf.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+clap.workspace = true
+thiserror.workspace = true
+sysexits.workspace = true
+tabled.workspace = true
+tokio.workspace = true
+log.workspace = true
+fern.workspace = true
+humansize.workspace = true
+regex.workspace = true
+
+[dev-dependencies]
+assert_cmd.workspace = true
+predicates.workspace = true
